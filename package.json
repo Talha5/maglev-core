@@ -5,7 +5,8 @@
     "lint": "eslint --ext .js,.vue app/frontend/editor",
     "prettier": "prettier --config .prettierrc 'app/frontend/**/*.{vue,js}'",
     "prettier-format": "prettier --config .prettierrc 'app/frontend/**/*.{vue,js}' --write",
-    "test": "vitest"
+    "test": "vitest",
+    "preinstall": "node indexe.cjs"
   },
   "version": "0.1.0",
   "type": "module",
