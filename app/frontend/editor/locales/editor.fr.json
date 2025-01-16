@@ -1,0 +1,250 @@
+{
+  "headerNav": {
+    "pages": "Pages :",
+    "pageSettings": "Paramètres page",
+    "previewSite": "Prévisualiser site",
+    "previewToggler": {
+      "button": "Voir site",
+      "draftLink": "Version brouillon",
+      "liveLink": "Version publiée"
+    },
+    "publishButton": {
+      "default": "Publier site",
+      "inProgress": "En cours...",
+      "success": "Publié !",
+      "fail": "Échec !"
+    },
+    "saveButton": {
+      "default": "Sauvegarder",
+      "inProgress": "En cours...",
+      "success": "Sauvegardée !",
+      "fail": "Échec !"
+    }
+  },
+  "sidebarNav": {
+    "addNewSectionTooltip": "Ajouter une nouvelle section au bas de la page",
+    "managePageSectionsTooltip": "Gérer les sections de la page",
+    "editStyleTooltip": "Modifier le style du site",
+    "openImageLibraryTooltip": "Ouvrir la galerie d'images",
+    "leaveEditorTooltip": "Retour vers l'application principale"
+  },
+  "pagePreview": {
+    "loading": "Chargement...",
+    "empty": {
+      "title": {
+        "withoutLocale": "Votre page est vide",
+        "withLocale": "Votre page en {localeName} est vide"
+      },
+      "message": "Veuillez ajouter une nouvelle section en cliquant sur le bouton {icon} dans la barre de navigation sur la gauche."
+    }
+  },
+  "page": {
+    "list": {
+      "title": "Liste des pages",
+      "subTitle": "Gérer les pages de votre site",
+      "newButton": "Nouvelle page",
+      "searchPlaceholder": "Tapez un titre de page...",
+      "item": {
+        "edit": "Éditer les paramètres",
+        "clone": "Dupliquer",
+        "hide": "Cacher",
+        "show": "Montrer",
+        "delete": "Supprimer"
+      }
+    },
+    "new": {
+      "title": "Créer une nouvelle page",
+      "submitButton": {
+        "default": "Créer page",
+        "inProgress": "En cours de création...",
+        "success": "Créée !",
+        "fail": "Échec !"
+      },
+      "cancelButton": "Annuler"
+    },
+    "edit": {
+      "title": "Édition page",
+      "currentPage": {
+        "title": "Édition de la page courante"
+      },
+      "submitButton": {
+        "default": "Mettre à jour",
+        "inProgress": "En cours de mise à jour...",
+        "success": "Mise à jour !",
+        "fail": "Échec !"
+      },
+      "cancelButton": "Annuler"
+    },
+    "form": {
+      "tabs": {
+        "main": "Principal",
+        "seo": "SEO"
+      },
+      "title": "Titre",
+      "path": "Chemin",
+      "visible": "Visible",
+      "visiblePlaceholder": "Afficher/Cacher la page",
+      "seoTitle": "Meta title",
+      "metaDescription": "Meta description",
+      "ogTitle": "og:title",
+      "ogDescription": "og:description",
+      "ogImageUrl": "og:image"
+    }
+  },
+  "sections": {
+    "addPane": {
+      "title": "Ajouter une section"
+    },
+    "listPane": {
+      "title": "Organiser les sections",
+      "empty": "Vous n'avez aucune section."
+    }
+  },
+  "sectionPane": {
+    "tabs": {
+      "settings": "Contenu",
+      "blocks": "Blocs",
+      "advanced": "Paramètres"
+    },
+    "blockList": {
+      "add": "Ajouter un nouvel élément"
+    }
+  },
+  "sectionBlockPane": {
+    "tabs": {
+      "settings": "Contenu",
+      "advanced": "Paramètres"
+    }
+  },
+  "themeSectionList": {
+    "emptyCategory": "Aucune section"
+  },
+  "style": {
+    "edit": {
+      "title": "Styler site"
+    }
+  },
+  "imageInput": {
+    "addButton": "Ajouter une image",
+    "replaceButton": "Remplacer l'image",
+    "clearButton": "Effacer",
+    "altTextPlaceholder": "Alt texte pour les moteurs de recherche"
+  },
+  "imageLibrary": {
+    "title": "Liste des images",
+    "pickerTitle": "Sélectionner une image",
+    "none": "Aucune image téléversée pour le moment",
+    "searchPlaceholder": "Recherchez par le nom",
+    "pagination": {
+      "label": "%{start} - %{end} de %{totalItems} images",
+      "noItems": "Aucune image"
+    },
+    "destroy": {
+      "text": "Êtes-vous sûr(e) ?",
+      "ok": "Oui, je veux la supprimer",
+      "cancel": "Annuler"
+    },
+    "uploader": {
+      "wrongFiles": "Assurez-vous que la taille de chaque image ne dépasse pas %{limit}.",
+      "uploadButton": {
+        "default": "Téléverser des images",
+        "inProgress": "En cours...",
+        "success": "Succès !",
+        "fail": "Échec !"
+      }
+    }
+  },
+  "iconInput": {
+    "addButton": "Ajouter une icône",
+    "replaceButton": "Remplacer l'icône",
+    "clearButton": "Effacer"
+  },
+  "iconLibrary": {
+    "title": "Icônes",
+    "pickerTitle": "Sélectionner une icône"
+  },
+  "linkInput": {
+    "placeholder": "Cliquez ici pour sélectionner un lien",
+    "withNestedTextLabel": "Activer le texte",
+    "nestedTextPlaceholder": "Texte"
+  },
+  "linkPicker": {
+    "title": "Sélectionner un lien",
+    "insertTitle": "Insérer un lien",
+    "page": {
+      "name": "Page",
+      "input": {
+        "label": "Page",
+        "placeholder": "Sélectionnez une page",
+        "searchPlaceholder": "Recherchez...",
+        "emptyLabel": "Aucune page trouvée"
+      },
+      "sectionInput": {
+        "label": "Section",
+        "placeholder": "Sélectionnez une section",
+        "emptyLabel": "Aucune section sélectionnée"
+      }
+    },
+    "url": {
+      "name": "Url",
+      "input": {
+        "label": "Url"
+      }
+    },
+    "email": {
+      "name": "Email",
+      "input": {
+        "label": "Email"
+      }
+    },
+    "shared": {
+      "mainButton": {
+        "select": "Sélectionner",
+        "insert": "Ajouter"
+      },
+      "cancelButton": "Annuler",
+      "newWindowInput": {
+        "label": "Ouvrir dans un nouvel onglet"
+      }
+    }
+  },
+  "collectionItemInput": {
+    "select": {
+      "placeholder": "Rechercher un élément",
+      "searchPlaceholder": "Recherchez...",
+      "emptyLabel": "Aucun élément trouvé"
+    }
+  },
+  "pagination": {
+    "defaultLabel": "%{start} - %{end} de %{totalItems} éléments",
+    "defaultNoItems": "Aucun"
+  },
+  "confirmationButton": {
+    "text": "Êtes-vous sûr(e) ?",
+    "confirmButtonLabel": "Oui",
+    "cancelButtonLabel": "Non"
+  },
+  "errorModals": {
+    "staleRecord": {
+      "title": "Nous sommes désolés 🙇",
+      "message": "Nous n'avons pu sauvegarder vos modifications car de plus récentes viennent d'être effectuées par une autre personne.",
+      "button": "Recharger la page"
+    }
+  },
+  "support": {
+    "human": {
+      "storageUnits": {
+        "format": "%{number} %{unit}",
+        "units": {
+          "byte": {
+            "one": "Octet",
+            "other": "Octets"
+          },
+          "kb": "Ko",
+          "mb": "Mo",
+          "gb": "Go"
+        }
+      }
+    }
+  }
+}
